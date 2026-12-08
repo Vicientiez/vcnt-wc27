@@ -12,4 +12,3 @@ const version = currentVersion.startsWith(`${baseVersion}.`) ? Number(currentVer
 packageJson.version = version ? `${baseVersion}.${version}`: baseVersion
 
 writeFileSync(packagePath, JSON.stringify(packageJson, null, 2) + '\n')
-console.log(`Updated version: ${ packageJson.version }`)

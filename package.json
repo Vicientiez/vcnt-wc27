@@ -1,13 +1,14 @@
 {
   "name": "vcnt-wc27",
   "private": true,
-  "version": "0.0.0",
+  "version": "26.12.9.4",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "deploy": "node src/config/version/update.js && tsc -b && vite build && firebase deploy"
+    "deploy": "node src/config/version/update.js && tsc -b && vite build && firebase deploy && node src/config/version/finish.js"
   },
   "dependencies": {
+    "colors": "^1.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
