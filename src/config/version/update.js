@@ -16,3 +16,4 @@ writeFileSync(packagePath, JSON.stringify(packageJson, null, 2) + '\n')
 
 execSync(`git add .`)
 execSync(`git commit -m "[Version]: ${ packageJson.version }"`, { stdio: 'inherit' })
+execSync('git push', { stdio: 'inherit' })
