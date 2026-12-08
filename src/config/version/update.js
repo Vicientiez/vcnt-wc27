@@ -8,7 +8,7 @@ const date = new Date()
 
 const baseVersion = [String(date.getFullYear()).slice(-2), date.getMonth() + 1, date.getDate()].join('.')
 const currentVersion = packageJson.version
-const version = currentVersion.startsWith(`${baseVersion}.`) ? Number(currentVersion.split('.').at(-1)) + 1: currentVersion === baseVersion ? 1 : 0
+const version = currentVersion.startsWith(`${ baseVersion }.`) ? Number(currentVersion.split('.').at(-1)) + 1: currentVersion === baseVersion ? 1 : 0
 
 packageJson.version = version ? `${ baseVersion }.${ version }`: baseVersion
 
