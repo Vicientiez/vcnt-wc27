@@ -8,6 +8,12 @@
         "Cho phép thêm ghi chú của mỗi commit",
         "Lưu phiên bản để tiện kiểm tra lại"
       ]
+    },
+    {
+      "path": "26.12.11.1",
+      "log": [
+        "Nâng cấp script deploy"
+      ]
     }
   ]
 }
