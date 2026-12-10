@@ -14,6 +14,12 @@
       "log": [
         "Nâng cấp script deploy"
       ]
+    },
+    {
+      "path": "26.12.11.2",
+      "log": [
+        "Chỉnh sửa deploy lần cuối"
+      ]
     }
   ]
 }

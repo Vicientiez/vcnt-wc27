@@ -99,8 +99,10 @@ try
 
     console.log()
     log.badge(' DEPLOYMENT SUCCESS ')
+    console.log()
     log.success(`Version: ${ colors.bgGreen.black.bold(` ${ packageJson.version } `)}`)
     log.success(`Admin: ${ colors.bgGreen.black.bold(' ONLINE ')}`)}
+
 catch (error)
 {
     console.log()
