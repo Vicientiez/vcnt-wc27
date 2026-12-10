@@ -101,7 +101,7 @@ try
     log.badge(' DEPLOYMENT SUCCESS ')
     console.log()
     log.success(`Version: ${ colors.bgGreen.black.bold(` ${ packageJson.version } `)}`)
-    log.success(`Admin: ${ colors.bgGreen.black.bold(' ONLINE ')}`)}
+    log.success(`Client: ${ colors.bgGreen.black.bold(' ONLINE ')}`)}
 
 catch (error)
 {

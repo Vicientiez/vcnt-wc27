@@ -20,6 +20,12 @@
       "log": [
         "Chỉnh sửa deploy lần cuối"
       ]
+    },
+    {
+      "path": "26.12.11.3",
+      "log": [
+        "Sửa text Admin -> Client"
+      ]
     }
   ]
 }
