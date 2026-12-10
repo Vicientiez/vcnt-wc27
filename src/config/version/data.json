@@ -1,3 +1,13 @@
 {
-  "version": "26.12.9.16"
+  "versions": [
+    {},
+    {
+      "path": "26.12.11",
+      "log": [
+        "Chỉnh sửa cấu trúc khi deploy",
+        "Cho phép thêm ghi chú của mỗi commit",
+        "Lưu phiên bản để tiện kiểm tra lại"
+      ]
+    }
+  ]
 }

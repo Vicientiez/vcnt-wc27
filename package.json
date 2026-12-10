@@ -1,11 +1,11 @@
 {
   "name": "vcnt-wc27",
   "private": true,
-  "version": "26.12.9.16",
+  "version": "26.12.11",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "deploy": "node src/config/version/update.js && tsc -b && vite build && firebase deploy && node src/config/version/finish.js"
+    "deploy": "node src/config/version/deploy.ts"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
